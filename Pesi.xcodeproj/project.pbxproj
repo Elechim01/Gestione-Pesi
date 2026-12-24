@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		C40BFADD2F8CF2A500992216 /* ElechimCore in Frameworks */ = {isa = PBXBuildFile; productRef = C40BFADC2F8CF2A500992216 /* ElechimCore */; };
 		C40BFAE72F8CF9E600992216 /* AllMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40BFAE62F8CF9E600992216 /* AllMock.swift */; };
 		C40BFAE82F8CF9E600992216 /* AllMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40BFAE62F8CF9E600992216 /* AllMock.swift */; };
 		C40BFAEF2F8D2F1700992216 /* PesoRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40BFAEE2F8D2F1600992216 /* PesoRow.swift */; };
 		C40BFAF02F8D2F1700992216 /* PesoRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40BFAEE2F8D2F1600992216 /* PesoRow.swift */; };
+		C448D80D30DD3D8400045AB1 /* ElechimCore in Frameworks */ = {isa = PBXBuildFile; productRef = C448D80C30DD3D8400045AB1 /* ElechimCore */; };
+		C448D80F30DD3D9000045AB1 /* ElechimCore in Frameworks */ = {isa = PBXBuildFile; productRef = C448D80E30DD3D9000045AB1 /* ElechimCore */; };
 		C4B330E02F8799740007CFA7 /* Pesi Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = C4B330DF2F8799740007CFA7 /* Pesi Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		C4B3319A2F87ECBA0007CFA7 /* ElechimCore in Frameworks */ = {isa = PBXBuildFile; productRef = C4B331992F87ECBA0007CFA7 /* ElechimCore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -168,7 +168,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C4B3319A2F87ECBA0007CFA7 /* ElechimCore in Frameworks */,
+				C448D80D30DD3D8400045AB1 /* ElechimCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -190,7 +190,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C40BFADD2F8CF2A500992216 /* ElechimCore in Frameworks */,
+				C448D80F30DD3D9000045AB1 /* ElechimCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -307,7 +307,7 @@
 			);
 			name = Pesi;
 			packageProductDependencies = (
-				C4B331992F87ECBA0007CFA7 /* ElechimCore */,
+				C448D80C30DD3D8400045AB1 /* ElechimCore */,
 			);
 			productName = Pesi;
 			productReference = C4B330BC2F8799710007CFA7 /* Pesi.app */;
@@ -376,7 +376,7 @@
 			);
 			name = "Pesi Watch App";
 			packageProductDependencies = (
-				C40BFADC2F8CF2A500992216 /* ElechimCore */,
+				C448D80E30DD3D9000045AB1 /* ElechimCore */,
 			);
 			productName = "Pesi Watch App";
 			productReference = C4B330DF2F8799740007CFA7 /* Pesi Watch App.app */;
@@ -472,7 +472,7 @@
 			mainGroup = C4B330B32F8799700007CFA7;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				C4B331972F87ECB00007CFA7 /* XCLocalSwiftPackageReference "../ElechimCore" */,
+				C448D80B30DD3D8400045AB1 /* XCRemoteSwiftPackageReference "ElechimCore" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = C4B330BD2F8799710007CFA7 /* Products */;
@@ -1124,22 +1124,26 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		C4B331972F87ECB00007CFA7 /* XCLocalSwiftPackageReference "../ElechimCore" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../ElechimCore;
+/* Begin XCRemoteSwiftPackageReference section */
+		C448D80B30DD3D8400045AB1 /* XCRemoteSwiftPackageReference "ElechimCore" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Elechim01/ElechimCore";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
 		};
-/* End XCLocalSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		C40BFADC2F8CF2A500992216 /* ElechimCore */ = {
+		C448D80C30DD3D8400045AB1 /* ElechimCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4B331972F87ECB00007CFA7 /* XCLocalSwiftPackageReference "../ElechimCore" */;
+			package = C448D80B30DD3D8400045AB1 /* XCRemoteSwiftPackageReference "ElechimCore" */;
 			productName = ElechimCore;
 		};
-		C4B331992F87ECBA0007CFA7 /* ElechimCore */ = {
+		C448D80E30DD3D9000045AB1 /* ElechimCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C4B331972F87ECB00007CFA7 /* XCLocalSwiftPackageReference "../ElechimCore" */;
+			package = C448D80B30DD3D8400045AB1 /* XCRemoteSwiftPackageReference "ElechimCore" */;
 			productName = ElechimCore;
 		};
 /* End XCSwiftPackageProductDependency section */
