@@ -1,0 +1,15 @@
+{
+  "originHash" : "05be854be0f5ca790e369e7d1f8042e218bd010a676e2ee19e825f3ddc3063a9",
+  "pins" : [
+    {
+      "identity" : "elechimcore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Elechim01/ElechimCore",
+      "state" : {
+        "revision" : "d2a5e6f58265abc305346cb010a2571cf1e99663",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
