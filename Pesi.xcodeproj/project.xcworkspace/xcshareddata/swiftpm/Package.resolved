@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Elechim01/ElechimCore",
       "state" : {
-        "revision" : "d2a5e6f58265abc305346cb010a2571cf1e99663",
-        "version" : "1.0.0"
+        "revision" : "b4b18150d0b6939cd420a7ad6d34ef62c45dd569",
+        "version" : "1.0.1"
       }
     }
   ],
